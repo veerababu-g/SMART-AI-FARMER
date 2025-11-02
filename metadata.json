@@ -1,0 +1,8 @@
+{
+  "name": "Smart Farmer AI",
+  "description": "An AI-powered assistant for farmers in India, providing daily advice, crop diagnosis, soil analysis, and market insights using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
